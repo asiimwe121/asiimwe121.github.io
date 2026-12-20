@@ -1,0 +1,127 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; }
+  body {
+    width: 1280px;
+    height: 585px;
+    overflow: hidden;
+    position: relative;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    background: radial-gradient(120% 120% at 30% 20%, #1c2330 0%, #0b0e13 60%);
+  }
+
+  /* Browser window with the desktop screen */
+  .browser {
+    position: absolute;
+    left: 60px;
+    top: 52px;
+    width: 820px;
+    border-radius: 18px;
+    background: #1f242c;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06);
+    overflow: hidden;
+    transform: perspective(1800px) rotateY(9deg) rotateX(3deg);
+    transform-origin: left center;
+  }
+  .browser-bar {
+    height: 46px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 18px;
+    background: #262c35;
+  }
+  .dot { width: 12px; height: 12px; border-radius: 50%; background: #4b5361; }
+  .url {
+    margin-left: 18px;
+    flex: 1;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    border-radius: 8px;
+    background: #171b21;
+    color: #c9d1dc;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+  }
+  .browser img { display: block; width: 100%; height: auto; }
+
+  /* Phone with the mobile screen */
+  .phone {
+    position: absolute;
+    left: 745px;
+    top: 84px;
+    width: 268px;
+    padding: 11px;
+    border-radius: 46px;
+    background: #0d0f12;
+    box-shadow:
+      0 0 0 2px #2b3038,
+      0 0 0 5px #15181d,
+      0 34px 70px rgba(0, 0, 0, 0.65);
+  }
+  .screen {
+    position: relative;
+    border-radius: 36px;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .status {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    background: #1a237e;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .island {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    width: 84px;
+    height: 24px;
+    margin-left: -42px;
+    border-radius: 14px;
+    background: #000000;
+  }
+  .status-icons { display: flex; gap: 5px; align-items: center; }
+  .bar { width: 3px; background: #ffffff; border-radius: 1px; }
+  .battery { width: 20px; height: 10px; border: 1.5px solid #ffffff; border-radius: 3px; position: relative; }
+  .battery::after { content: ""; position: absolute; inset: 1.5px 5px 1.5px 1.5px; background: #ffffff; border-radius: 1px; }
+  .screen img { display: block; width: 100%; height: auto; }
+  .home-bar { height: 22px; display: flex; align-items: center; justify-content: center; background: #ffffff; }
+  .home-bar span { width: 96px; height: 4px; border-radius: 4px; background: #1f2937; }
+</style>
+</head>
+<body>
+  <div class="browser">
+    <div class="browser-bar">
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      <span class="url">JUSTICELINKUG.ORG</span>
+    </div>
+    <img src="../images/justicelink-desktop.png" alt="">
+  </div>
+
+  <div class="phone">
+    <div class="screen">
+      <div class="status">
+        <span>9:41</span>
+        <span class="status-icons">
+          <span class="bar" style="height:4px"></span><span class="bar" style="height:6px"></span><span class="bar" style="height:8px"></span><span class="bar" style="height:10px"></span>
+          <span class="battery"></span>
+        </span>
+      </div>
+      <div class="island"></div>
+      <img src="../images/justicelink-mobile.png" alt="">
+      <div class="home-bar"><span></span></div>
+    </div>
+  </div>
+</body>
+</html>
