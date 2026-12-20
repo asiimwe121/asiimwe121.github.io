@@ -15,13 +15,13 @@
   fill     colour under the phone screenshot if it is shorter than the screen
 -->
 <style>
-  /* Both screens fill the picture, with the same thin margin all round.
-     Sizes: desktop 1081 x 466, phone 262 x 466, overlapping by 90px. */
+  /* Desktop screen top left, phone screen hanging on the right:
+     it starts lower than the desktop and ends below it. */
   html, body { margin: 0; }
   * { box-sizing: border-box; }
   body {
     width: 1280px;
-    height: 494px;
+    height: 571px;
     overflow: hidden;
     position: relative;
     background: linear-gradient(180deg, #f5f7fa 0%, #e9edf3 100%);
@@ -31,8 +31,8 @@
     position: absolute;
     left: 14px;
     top: 14px;
-    width: 1081px;
-    height: 466px;
+    width: 1121px;
+    height: 483px;
     border: 5px solid #111827;
     border-radius: 14px;
     overflow: hidden;
@@ -44,9 +44,9 @@
   .mobile {
     position: absolute;
     right: 14px;
-    top: 14px;
-    width: 262px;
-    height: 466px;
+    bottom: 14px;
+    width: 251px;
+    height: 446px;
     border: 5px solid #111827;
     border-radius: 26px;
     overflow: hidden;
