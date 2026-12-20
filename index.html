@@ -65,6 +65,7 @@
 
     body {
       margin: 0;
+      overflow-x: hidden;
       background: #ffffff;
       color: var(--text);
       font-family: Inter, system-ui, sans-serif;
@@ -91,6 +92,35 @@
       gap: 20px 32px;
       padding-bottom: clamp(20px, 3vw, 28px);
       border-bottom: 1px solid var(--border);
+      position: relative;
+      isolation: isolate;
+    }
+
+    /* Soft cyan glow behind the top section */
+    .intro::before {
+      content: "";
+      position: absolute;
+      z-index: -2;
+      inset: -60px -40px -20px -40px;
+      background:
+        radial-gradient(circle at 12% 40%, rgba(34, 211, 238, 0.28), transparent 38%),
+        radial-gradient(circle at 88% 30%, rgba(34, 211, 238, 0.22), transparent 42%);
+      filter: blur(28px);
+      pointer-events: none;
+    }
+
+    /* Faint spiral behind the contact buttons */
+    .intro::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      top: -60px;
+      bottom: 0;
+      right: -80px;
+      width: 420px;
+      background: url("images/spiral.svg") center / 420px 420px no-repeat;
+      opacity: 0.18;
+      pointer-events: none;
     }
 
     .brand {
