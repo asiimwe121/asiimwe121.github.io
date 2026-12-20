@@ -20,7 +20,7 @@ PROJECTS = [
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
-    page = browser.new_page(viewport={"width": 1280, "height": 800}, device_scale_factor=2)
+    page = browser.new_page(viewport={"width": 1280, "height": 494}, device_scale_factor=2)
     for output, desktop, mobile, fill in PROJECTS:
         query = urlencode({"desktop": desktop, "mobile": mobile, "fill": fill})
         page.goto(TEMPLATE.as_uri() + "?" + query)

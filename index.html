@@ -20,13 +20,13 @@
   <meta property="og:url" content="https://asiimwe121.github.io/">
   <meta property="og:title" content="Asiimwe Allan – Software Engineer">
   <meta property="og:description" content="We build mobile apps, web apps, websites and business systems.">
-  <meta property="og:image" content="https://asiimwe121.github.io/images/share-preview-2026-12-20h.jpg">
+  <meta property="og:image" content="https://asiimwe121.github.io/images/share-preview-2026-12-20i.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Asiimwe Allan – Software Engineer">
   <meta name="twitter:description" content="We build mobile apps, web apps, websites and business systems.">
-  <meta name="twitter:image" content="https://asiimwe121.github.io/images/share-preview-2026-12-20h.jpg">
+  <meta name="twitter:image" content="https://asiimwe121.github.io/images/share-preview-2026-12-20i.jpg">
 
   <!-- Tells Google who this site is about -->
   <script type="application/ld+json">
@@ -35,7 +35,7 @@
     "@type": "Person",
     "name": "Asiimwe Allan",
     "url": "https://asiimwe121.github.io/",
-    "image": "https://asiimwe121.github.io/images/share-preview-2026-12-20h.jpg",
+    "image": "https://asiimwe121.github.io/images/share-preview-2026-12-20i.jpg",
     "jobTitle": "Software Engineer",
     "sameAs": [
       "https://github.com/asiimwe121",
@@ -220,11 +220,11 @@
       overflow: hidden;
     }
 
+    /* Arrow sits in the top-right corner of the text, so it never covers the screens */
     .open-site {
       position: absolute;
-      z-index: 2;
-      top: 12px;
-      right: 12px;
+      top: 16px;
+      right: 16px;
       width: 44px;
       height: 44px;
       display: flex;
@@ -248,18 +248,22 @@
     .screenshot img {
       display: block;
       width: 100%;
-      aspect-ratio: 1280 / 800;
+      aspect-ratio: 1280 / 494;
       object-fit: cover;
       object-position: top;
     }
 
 
     .work-info {
+      position: relative;
       display: flex;
       flex-direction: column;
       gap: 8px;
       padding: 20px;
     }
+
+    .work-type,
+    .work-name { padding-right: 52px; }
 
     .work-type {
       margin: 0;
@@ -485,13 +489,13 @@
       <div class="work-list">
 
         <article class="work-card">
-          <a class="open-site" href="https://justicelinkug.org" aria-label="Open JusticeLink Uganda">
-            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
-          </a>
           <a class="screenshot" href="https://justicelinkug.org">
             <img src="images/justicelink-mockup.jpg" alt="JusticeLink Uganda on a computer and on a phone">
           </a>
           <div class="work-info">
+            <a class="open-site" href="https://justicelinkug.org" aria-label="Open JusticeLink Uganda">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+            </a>
             <p class="work-type">Web &amp; mobile app</p>
             <h3 class="work-name">JusticeLink Uganda</h3>
             <p class="work-text">A digital justice platform that simplifies case reporting and connects people with legal services and nearby emergency help.</p>
@@ -499,13 +503,13 @@
         </article>
 
         <article class="work-card">
-          <a class="open-site" href="https://rawtechnologyug.com" aria-label="Open RAW Technology">
-            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
-          </a>
           <a class="screenshot" href="https://rawtechnologyug.com">
             <img src="images/raw-technology-mockup.jpg" alt="RAW Technology website on a computer and on a phone">
           </a>
           <div class="work-info">
+            <a class="open-site" href="https://rawtechnologyug.com" aria-label="Open RAW Technology">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+            </a>
             <p class="work-type">Website</p>
             <h3 class="work-name">RAW Technology</h3>
             <p class="work-text">Corporate website for a GPS tracking, telematics and IoT company, presenting its solutions, industries and pricing.</p>
@@ -513,13 +517,13 @@
         </article>
 
         <article class="work-card">
-          <a class="open-site" href="https://oeuvremedia.org" aria-label="Open Oeuvre Media">
-            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
-          </a>
           <a class="screenshot" href="https://oeuvremedia.org">
             <img src="images/oeuvre-media-mockup.jpg" alt="Oeuvre Media website on a computer and on a phone">
           </a>
           <div class="work-info">
+            <a class="open-site" href="https://oeuvremedia.org" aria-label="Open Oeuvre Media">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+            </a>
             <p class="work-type">Website</p>
             <h3 class="work-name">Oeuvre Media</h3>
             <p class="work-text">Website for a film and video production company, presenting its services, projects, team and creative work.</p>
