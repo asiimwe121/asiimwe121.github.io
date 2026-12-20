@@ -92,36 +92,6 @@
       gap: 20px 32px;
       padding-bottom: clamp(20px, 3vw, 28px);
       border-bottom: 1px solid var(--border);
-      position: relative;
-      isolation: isolate;
-    }
-
-    /* Soft glow in the colours of my projects: JusticeLink blue, RAW orange, Oeuvre teal */
-    .intro::before {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      inset: -60px -60px -20px -60px;
-      background:
-        radial-gradient(circle at 12% 45%, rgba(37, 52, 160, 0.22), transparent 34%),
-        radial-gradient(circle at 55% 20%, rgba(249, 115, 22, 0.18), transparent 30%),
-        radial-gradient(circle at 90% 55%, rgba(20, 184, 166, 0.24), transparent 34%);
-      filter: blur(30px);
-      pointer-events: none;
-    }
-
-    /* Faint spiral behind the contact buttons */
-    .intro::after {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      top: -60px;
-      bottom: 0;
-      right: -80px;
-      width: 420px;
-      background: url("images/spiral.svg") center / 420px 420px no-repeat;
-      opacity: 0.18;
-      pointer-events: none;
     }
 
     .brand {
