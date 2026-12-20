@@ -2,8 +2,8 @@
 <html>
 <head>
 <meta charset="utf-8">
-<!-- Picture for the JusticeLink card: the desktop screen filling the frame,
-     with the phone app standing in front of it on the right -->
+<!-- Picture for the JusticeLink card: a laptop showing the desktop app,
+     with a separate phone standing in front of it on the right -->
 <style>
   html, body { margin: 0; }
   body {
@@ -12,71 +12,122 @@
     overflow: hidden;
     position: relative;
     font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
-    background: url("../images/justicelink-desktop.png") top center / cover no-repeat;
+    background: linear-gradient(180deg, #f5f7fa 0%, #e9edf3 100%);
   }
 
+  /* Laptop */
+  .laptop {
+    position: absolute;
+    left: 150px;
+    top: 34px;
+    width: 780px;
+  }
+  .lid {
+    padding: 14px 14px 18px;
+    border-radius: 22px 22px 6px 6px;
+    background: #16181d;
+    box-shadow: 0 0 0 2px #2a2e36;
+    position: relative;
+  }
+  .camera {
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    width: 5px;
+    height: 5px;
+    margin-left: -2.5px;
+    border-radius: 50%;
+    background: #3a3f48;
+  }
+  .lid img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  .base {
+    position: relative;
+    height: 20px;
+    margin: 0 -60px;
+    border-radius: 2px 2px 14px 14px;
+    background: linear-gradient(180deg, #e2e5ea 0%, #b9bec7 70%, #9aa0aa 100%);
+    box-shadow: 0 18px 30px rgba(15, 23, 42, 0.22);
+  }
+  .base::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 130px;
+    height: 7px;
+    margin-left: -65px;
+    border-radius: 0 0 8px 8px;
+    background: #a7adb7;
+  }
+
+  /* Phone */
   .phone {
     position: absolute;
-    right: 240px;
-    bottom: 22px;
-    width: 205px;
-    padding: 9px;
-    border-radius: 40px;
+    left: 812px;
+    top: 128px;
+    width: 206px;
+    padding: 8px;
+    border-radius: 36px;
     background: #0d0f12;
     box-shadow:
       0 0 0 2px #2b3038,
       0 0 0 4px #15181d,
-      0 24px 50px rgba(15, 23, 42, 0.45);
+      0 28px 50px rgba(15, 23, 42, 0.38);
   }
   .screen {
     position: relative;
-    border-radius: 32px;
+    border-radius: 29px;
     overflow: hidden;
     background: #ffffff;
   }
   .status {
-    height: 34px;
+    height: 30px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 20px;
+    padding: 0 18px;
     background: #1a237e;
     color: #ffffff;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 600;
   }
   .island {
     position: absolute;
-    top: 9px;
+    top: 7px;
     left: 50%;
-    width: 70px;
-    height: 20px;
-    margin-left: -35px;
-    border-radius: 12px;
+    width: 62px;
+    height: 18px;
+    margin-left: -31px;
+    border-radius: 10px;
     background: #000000;
   }
-  .status-icons { display: flex; gap: 4px; align-items: flex-end; }
-  .bar { width: 3px; background: #ffffff; border-radius: 1px; }
-  .battery { width: 18px; height: 9px; border: 1.5px solid #ffffff; border-radius: 3px; position: relative; margin-left: 3px; }
-  .battery::after { content: ""; position: absolute; inset: 1.5px 4px 1.5px 1.5px; background: #ffffff; border-radius: 1px; }
+  .status-icons { display: flex; gap: 3px; align-items: flex-end; }
+  .bar { width: 2.5px; background: #ffffff; border-radius: 1px; }
+  .battery { width: 16px; height: 8px; border: 1.5px solid #ffffff; border-radius: 3px; position: relative; margin-left: 3px; }
+  .battery::after { content: ""; position: absolute; inset: 1px 4px 1px 1px; background: #ffffff; border-radius: 1px; }
   .screen img { display: block; width: 100%; height: auto; }
-  .home-bar { height: 18px; display: flex; align-items: center; justify-content: center; background: #ffffff; }
-  .home-bar span { width: 80px; height: 4px; border-radius: 4px; background: #1f2937; }
 </style>
 </head>
 <body>
+  <div class="laptop">
+    <div class="lid">
+      <span class="camera"></span>
+      <img src="../images/justicelink-desktop.png" alt="">
+    </div>
+    <div class="base"></div>
+  </div>
+
   <div class="phone">
     <div class="screen">
       <div class="status">
         <span>9:41</span>
         <span class="status-icons">
-          <span class="bar" style="height:4px"></span><span class="bar" style="height:6px"></span><span class="bar" style="height:8px"></span><span class="bar" style="height:10px"></span>
+          <span class="bar" style="height:3px"></span><span class="bar" style="height:5px"></span><span class="bar" style="height:7px"></span><span class="bar" style="height:9px"></span>
           <span class="battery"></span>
         </span>
       </div>
       <div class="island"></div>
       <img src="../images/justicelink-mobile.png" alt="">
-      <div class="home-bar"><span></span></div>
     </div>
   </div>
 </body>
