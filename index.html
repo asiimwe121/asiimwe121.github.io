@@ -93,6 +93,18 @@
       border-bottom: 1px solid var(--border);
     }
 
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2vw, 22px);
+    }
+
+    .logo {
+      width: clamp(60px, 8vw, 92px);
+      height: auto;
+      flex-shrink: 0;
+    }
+
     .name-block {
       display: flex;
       flex-direction: column;
@@ -374,6 +386,7 @@
     /* On phones the top section stacks and centres */
     @media (max-width: 760px) {
       .intro,
+      .brand,
       .name-block,
       .intro-side {
         flex-direction: column;
@@ -401,9 +414,12 @@
   <main class="page">
 
     <header class="intro">
-      <div class="name-block">
-        <h1 class="name">Asiimwe Allan</h1>
-        <p class="title">Software Engineer · Full-Stack Developer</p>
+      <div class="brand">
+        <img class="logo" src="images/logo-512.png" alt="Asiimwe Allan logo" width="84" height="84">
+        <div class="name-block">
+          <h1 class="name">Asiimwe Allan</h1>
+          <p class="title">Software Engineer · Full-Stack Developer</p>
+        </div>
       </div>
 
       <div class="intro-side">
