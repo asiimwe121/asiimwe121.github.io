@@ -2,8 +2,18 @@
 <html>
 <head>
 <meta charset="utf-8">
-<!-- Picture for the JusticeLink card: a laptop showing the desktop app,
-     with a separate phone standing in front of it on the right -->
+<!--
+  Picture for a work card: a laptop showing the desktop site, with a phone
+  standing in front of it on the right.
+
+  Settings come from the address, for example:
+  device-mockup.html?desktop=raw-technology.jpg&mobile=raw-technology-mobile.png&bar=%234a4540&fill=%23ffffff
+
+  desktop  desktop screenshot in ../images
+  mobile   phone screenshot in ../images
+  bar      colour of the phone's top status bar (match the site's header)
+  fill     colour under the phone screenshot if it is shorter than the screen
+-->
 <style>
   html, body { margin: 0; }
   body {
@@ -15,12 +25,13 @@
     background: linear-gradient(180deg, #f5f7fa 0%, #e9edf3 100%);
   }
 
-  /* Laptop */
+  /* Laptop, centred top to bottom */
   .laptop {
     position: absolute;
     left: 150px;
-    top: 80px;
+    top: 50%;
     width: 780px;
+    transform: translateY(-52%);
   }
   .lid {
     padding: 14px 14px 18px;
@@ -60,11 +71,11 @@
     background: #a7adb7;
   }
 
-  /* Phone */
+  /* Phone with a normal phone shape, whatever the screenshot's height */
   .phone {
     position: absolute;
     left: 812px;
-    top: 128px;
+    bottom: 40px;
     width: 206px;
     padding: 8px;
     border-radius: 36px;
@@ -76,17 +87,19 @@
   }
   .screen {
     position: relative;
+    height: 390px;
     border-radius: 29px;
     overflow: hidden;
-    background: #ffffff;
+    display: flex;
+    flex-direction: column;
   }
   .status {
+    flex-shrink: 0;
     height: 30px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0 18px;
-    background: #1a237e;
     color: #ffffff;
     font-size: 11px;
     font-weight: 600;
@@ -112,14 +125,14 @@
   <div class="laptop">
     <div class="lid">
       <span class="camera"></span>
-      <img src="../images/justicelink-desktop.png" alt="">
+      <img id="desktop" alt="">
     </div>
     <div class="base"></div>
   </div>
 
   <div class="phone">
-    <div class="screen">
-      <div class="status">
+    <div class="screen" id="screen">
+      <div class="status" id="status">
         <span>9:41</span>
         <span class="status-icons">
           <span class="bar" style="height:3px"></span><span class="bar" style="height:5px"></span><span class="bar" style="height:7px"></span><span class="bar" style="height:9px"></span>
@@ -127,8 +140,16 @@
         </span>
       </div>
       <div class="island"></div>
-      <img src="../images/justicelink-mobile.png" alt="">
+      <img id="mobile" alt="">
     </div>
   </div>
+
+  <script>
+    const settings = new URLSearchParams(location.search);
+    document.getElementById('desktop').src = '../images/' + settings.get('desktop');
+    document.getElementById('mobile').src = '../images/' + settings.get('mobile');
+    document.getElementById('status').style.background = settings.get('bar') || '#111827';
+    document.getElementById('screen').style.background = settings.get('fill') || '#ffffff';
+  </script>
 </body>
 </html>
