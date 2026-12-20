@@ -394,10 +394,11 @@
         grid-template-columns: auto 1fr;
         grid-template-areas:
           "logo  name"
-          "title links"
+          "logo  links"
+          "title ."
           "build build";
         align-items: center;
-        gap: 8px 12px;
+        gap: 6px 12px;
       }
 
       /* Let the logo, name and title sit directly in the grid */
@@ -425,6 +426,7 @@
       .name {
         grid-area: name;
         justify-self: center;
+        align-self: end;
         white-space: nowrap;
         font-size: clamp(28px, 8vw, 48px);
       }
@@ -433,6 +435,7 @@
         grid-area: links;
         justify-self: center;
         align-self: start;
+        margin-top: 4px;
         gap: 8px;
       }
 
