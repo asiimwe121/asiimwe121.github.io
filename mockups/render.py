@@ -11,18 +11,18 @@ ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "mockups" / "device-mockup.html"
 
 # One line per project: output picture, desktop screenshot, phone screenshot,
-# phone status bar colour, colour under a short phone screenshot
+# colour under a short phone screenshot
 PROJECTS = [
-    ("justicelink-mockup.jpg", "justicelink-desktop.png", "justicelink-mobile.png", "#1a237e", "#ffffff"),
-    ("raw-technology-mockup.jpg", "raw-technology.jpg", "raw-technology-mobile.png", "#4a4540", "#1a1e21"),
-    ("oeuvre-media-mockup.jpg", "oeuvre-media.jpg", "oeuvre-media-mobile.png", "#08090a", "#040e10"),
+    ("justicelink-mockup.jpg", "justicelink-desktop.png", "justicelink-mobile.png", "#ffffff"),
+    ("raw-technology-mockup.jpg", "raw-technology.jpg", "raw-technology-mobile.png", "#1a1e21"),
+    ("oeuvre-media-mockup.jpg", "oeuvre-media.jpg", "oeuvre-media-mobile.png", "#040e10"),
 ]
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
-    page = browser.new_page(viewport={"width": 1280, "height": 585}, device_scale_factor=2)
-    for output, desktop, mobile, bar, fill in PROJECTS:
-        query = urlencode({"desktop": desktop, "mobile": mobile, "bar": bar, "fill": fill})
+    page = browser.new_page(viewport={"width": 1280, "height": 800}, device_scale_factor=2)
+    for output, desktop, mobile, fill in PROJECTS:
+        query = urlencode({"desktop": desktop, "mobile": mobile, "fill": fill})
         page.goto(TEMPLATE.as_uri() + "?" + query)
         page.wait_for_load_state("networkidle")
         page.wait_for_timeout(300)
