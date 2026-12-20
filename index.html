@@ -110,6 +110,20 @@
       pointer-events: none;
     }
 
+    /* Faint spiral behind the contact buttons */
+    .intro::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      top: -60px;
+      bottom: 0;
+      right: -80px;
+      width: 420px;
+      background: url("images/spiral.svg") center / 420px 420px no-repeat;
+      opacity: 0.18;
+      pointer-events: none;
+    }
+
     .brand {
       display: flex;
       align-items: center;
