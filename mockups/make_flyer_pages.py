@@ -33,15 +33,15 @@ PAGE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{title} – Asiimwe Allan</title>
+  <title>{title} – Oeuvre Media</title>
   <meta name="description" content="We build mobile apps, web apps, websites and business systems.">
   <link rel="icon" href="../favicon.ico" sizes="any">
 
   <!-- How this link looks when shared on WhatsApp and other apps -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Asiimwe Allan">
+  <meta property="og:site_name" content="Oeuvre Media">
   <meta property="og:url" content="{site}/{folder}/">
-  <meta property="og:title" content="{title} – Asiimwe Allan">
+  <meta property="og:title" content="{title} – Oeuvre Media">
   <meta property="og:description" content="We build mobile apps, web apps, websites and business systems. Tap to chat with us.">
   <meta property="og:image" content="{site}/images/{share}">
   <meta property="og:image:width" content="1080">
