@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Cover photo for the Google Business Profile. 1920 x 1080 (16:9). -->
+<link rel="stylesheet" href="devices.css">
+<style>
+  @font-face { font-family: CardSerif; src: url(fonts/InstrumentSerif-Italic.ttf); }
+  @font-face { font-family: CardSans; src: url(fonts/InstrumentSans-Regular.ttf); }
+  @font-face { font-family: CardSans; font-weight: 700; src: url(fonts/InstrumentSans-Bold.ttf); }
+  @font-face { font-family: CardMono; font-weight: 700; src: url(fonts/JetBrainsMono-Bold.ttf); }
+
+  html, body { margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    position: relative;
+    background: #0f172a;
+    color: #ffffff;
+    font-family: CardSans, sans-serif;
+  }
+
+  /* Soft coloured lights in the background */
+  .light { position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.55; }
+  .light.violet { width: 700px; height: 700px; left: 900px; top: -200px; background: #8b5cf6; }
+  .light.orange { width: 560px; height: 560px; left: 1450px; top: 560px; background: #f97316; }
+  .light.cyan { width: 520px; height: 520px; left: -160px; top: 640px; background: #22d3ee; opacity: 0.35; }
+
+  .text { position: absolute; left: 150px; top: 210px; width: 860px; }
+  .brand { display: flex; align-items: center; gap: 18px; }
+  .brand img { width: 84px; height: 84px; border-radius: 18px; }
+  .brand span { font-family: CardSerif, serif; font-size: 52px; }
+  h1 { margin: 46px 0 0; font-size: 104px; line-height: 1.02; letter-spacing: -2px; }
+  h1 em {
+    font-family: CardSerif, serif;
+    font-weight: 400;
+    background: linear-gradient(90deg, #22d3ee, #a78bfa, #fb923c);
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  .tags { display: flex; gap: 14px; margin-top: 46px; }
+  .tags span { white-space: nowrap; padding: 12px 22px; border-radius: 999px; font-size: 26px; font-weight: 700; color: #0f172a; }
+
+  .whatsapp { display: flex; align-items: center; gap: 14px; margin-top: 56px; font-size: 36px; font-weight: 700; }
+  .whatsapp svg { color: #22c55e; }
+
+  .devices { position: absolute; left: 1150px; top: 250px; width: 660px; --accent: #a78bfa; }
+  .devices .laptop { width: 660px; }
+  .devices .phone { position: absolute; left: -40px; top: 200px; width: 190px; --accent: #fb923c; }
+</style>
+</head>
+<body>
+  <div class="light violet"></div>
+  <div class="light orange"></div>
+  <div class="light cyan"></div>
+
+  <div class="text">
+    <div class="brand">
+      <img src="../images/logo-512.png" alt="">
+      <span>Asiimwe Allan</span>
+    </div>
+    <h1>Apps &amp; websites that <em>grow</em> your business</h1>
+    <div class="tags">
+      <span style="background:#a78bfa">Mobile apps</span>
+      <span style="background:#22d3ee">Web apps</span>
+      <span style="background:#fb923c">Websites</span>
+      <span style="background:#4ade80">Business systems</span>
+    </div>
+    <div class="whatsapp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</div>
+  </div>
+
+  <div class="devices">
+      <div class="laptop">
+        <div class="lid">
+          <div class="desk-screen">
+            <div class="desk-side">
+              <div class="logo"></div>
+              <div class="item on"></div><div class="item"></div><div class="item"></div><div class="item"></div><div class="item"></div>
+            </div>
+            <div class="desk-main">
+              <div class="desk-top"><div class="search"></div><div class="avatar"></div></div>
+              <div class="stats">
+                <div class="stat"><b></b><span></span></div>
+                <div class="stat"><b></b><span></span></div>
+                <div class="stat"><b></b><span></span></div>
+              </div>
+              <div class="chart">
+                <i style="height:40%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:92%"></i><i style="height:72%"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="base"></div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="island"></div>
+          <div class="phone-head"><b></b><span></span></div>
+          <div class="phone-body">
+            <div class="phone-card"><i></i><div><b></b><span></span></div></div>
+            <div class="phone-card"><i></i><div><b></b><span></span></div></div>
+            <div class="phone-card"><i></i><div><b></b><span></span></div></div>
+            <div class="phone-button"></div>
+          </div>
+        </div>
+      </div>
+  </div>
+</body>
+</html>

@@ -2,6 +2,7 @@
   Drawn laptop and phone used on the flyers.
   The screens show a simple made-up app, not a real project.
   Size them by setting width on .laptop and .phone.
+  Screen colour: set --accent on a parent (cyan if not set).
 */
 
 /* ---------- Laptop ---------- */
@@ -38,9 +39,9 @@
   overflow: hidden;
 }
 .desk-side { background: #0f172a; padding: 14px 12px; display: flex; flex-direction: column; gap: 10px; }
-.desk-side .logo { width: 38%; aspect-ratio: 1; background: #22d3ee; border-radius: 6px; margin-bottom: 8px; }
+.desk-side .logo { width: 38%; aspect-ratio: 1; background: var(--accent, #22d3ee); border-radius: 6px; margin-bottom: 8px; }
 .desk-side .item { height: 9px; background: #334155; border-radius: 5px; }
-.desk-side .item.on { background: #22d3ee; width: 80%; }
+.desk-side .item.on { background: var(--accent, #22d3ee); width: 80%; }
 .desk-main { padding: 14px 16px; display: flex; flex-direction: column; gap: 12px; }
 .desk-top { display: flex; justify-content: space-between; align-items: center; }
 .desk-top .search { width: 46%; height: 16px; background: #e2e8f0; border-radius: 8px; }
@@ -59,7 +60,7 @@
   border: 1px solid #e2e8f0;
   border-radius: 8px;
 }
-.chart i { flex: 1; background: #22d3ee; border-radius: 4px 4px 0 0; }
+.chart i { flex: 1; background: var(--accent, #22d3ee); border-radius: 4px 4px 0 0; }
 .chart i:nth-child(even) { background: #0f172a; }
 
 /* ---------- Phone ---------- */
@@ -90,7 +91,7 @@
 }
 .phone-head { background: #0f172a; padding: 40px 14px 18px; }
 .phone-head b { display: block; width: 62%; height: 12px; background: #ffffff; border-radius: 4px; }
-.phone-head span { display: block; width: 40%; height: 8px; margin-top: 8px; background: #22d3ee; border-radius: 4px; }
+.phone-head span { display: block; width: 40%; height: 8px; margin-top: 8px; background: var(--accent, #22d3ee); border-radius: 4px; }
 .phone-body { flex: 1; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
 .phone-card {
   display: flex;
@@ -101,8 +102,8 @@
   border-radius: 12px;
   padding: 10px;
 }
-.phone-card i { width: 28px; height: 28px; flex: none; background: #22d3ee; border-radius: 8px; }
+.phone-card i { width: 28px; height: 28px; flex: none; background: var(--accent, #22d3ee); border-radius: 8px; }
 .phone-card div { flex: 1; }
 .phone-card b { display: block; width: 80%; height: 8px; background: #0f172a; border-radius: 4px; }
 .phone-card span { display: block; width: 55%; height: 6px; margin-top: 6px; background: #cbd5e1; border-radius: 4px; }
-.phone-button { height: 30px; margin: auto 0 6px; background: #22d3ee; border-radius: 15px; }
+.phone-button { height: 30px; margin: auto 0 6px; background: var(--accent, #22d3ee); border-radius: 15px; }
