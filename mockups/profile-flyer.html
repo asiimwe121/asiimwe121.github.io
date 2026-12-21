@@ -43,16 +43,28 @@
   .headline em { font-family: CardSerif, serif; font-weight: 400; color: #22d3ee; }
   .sub { margin: 18px 0 0; font-size: 28px; color: #cbd5e1; }
 
-  /* Middle: what we build */
+  /* Middle: what we build, as four cards that fill the space */
   .services {
-    display: flex;
-    justify-content: space-between;
-    padding: 40px 56px 0;
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    padding: 40px 56px;
   }
-  .service { display: flex; align-items: center; gap: 12px; font-size: 25px; font-weight: 700; }
+  .service {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+    padding: 28px 30px;
+    border: 3px solid #22d3ee;
+    border-radius: 24px;
+  }
+  .service h2 { margin: 0; font-size: 36px; }
+  .service p { margin: 0; font-size: 23px; line-height: 1.35; color: #374151; }
   .service i {
-    width: 52px;
-    height: 52px;
+    width: 64px;
+    height: 64px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -60,22 +72,6 @@
     color: #0f172a;
     border-radius: 999px;
   }
-
-  /* Our work: JusticeLink big on the left, the two websites stacked on the right */
-  /* Fills the space between the services and the bottom band */
-  .work-area { flex: 1; display: flex; flex-direction: column; justify-content: center; }
-  .work-label {
-    margin: 0 56px 14px;
-    font-size: 20px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    color: #0e7490;
-  }
-  .work { display: flex; gap: 16px; padding: 0 56px; align-items: center; }
-  .work img { display: block; border: 1px solid #e5e7eb; border-radius: 14px; }
-  .work .big { width: 616px; }
-  .work .stack { display: flex; flex-direction: column; gap: 14px; }
-  .work .stack img { width: 336px; }
 
   /* Bottom: cyan band with how to reach us */
   .bottom {
@@ -111,32 +107,25 @@
 
   <div class="services">
     <div class="service">
-      <i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M11 18h2"></path></svg></i>
-      Mobile apps
+      <i><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M11 18h2"></path></svg></i>
+      <h2>Mobile apps</h2>
+      <p>Android and iPhone apps your customers will love to use.</p>
     </div>
     <div class="service">
-      <i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"></rect><path d="M8 22h8"></path><path d="M12 18v4"></path></svg></i>
-      Web apps
+      <i><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"></rect><path d="M8 22h8"></path><path d="M12 18v4"></path></svg></i>
+      <h2>Web apps</h2>
+      <p>Online tools and portals that work on any device.</p>
     </div>
     <div class="service">
-      <i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"></path></svg></i>
-      Websites
+      <i><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"></path></svg></i>
+      <h2>Websites</h2>
+      <p>Modern, fast websites that bring you new customers.</p>
     </div>
     <div class="service">
-      <i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg></i>
-      Business systems
+      <i><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg></i>
+      <h2>Business systems</h2>
+      <p>Systems for sales, stock, staff and records, all in one place.</p>
     </div>
-  </div>
-
-  <div class="work-area">
-  <p class="work-label">OUR RECENT WORK</p>
-  <div class="work">
-    <img class="big" src="../images/justicelink-mockup.jpg" alt="">
-    <div class="stack">
-      <img src="../images/raw-technology-mockup.jpg" alt="">
-      <img src="../images/oeuvre-media-mockup.jpg" alt="">
-    </div>
-  </div>
   </div>
 
   <div class="bottom">
