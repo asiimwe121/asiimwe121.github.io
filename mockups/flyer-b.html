@@ -1,0 +1,124 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!--
+  Flyer B: navy, headline on top, laptop and phone in the middle. 1080 x 1080.
+  Made into a JPG by mockups/render_profile.py
+-->
+<link rel="stylesheet" href="devices.css">
+<style>
+  @font-face { font-family: CardSerif; src: url(fonts/InstrumentSerif-Italic.ttf); }
+  @font-face { font-family: CardSans; src: url(fonts/InstrumentSans-Regular.ttf); }
+  @font-face { font-family: CardSans; font-weight: 700; src: url(fonts/InstrumentSans-Bold.ttf); }
+
+  html, body { margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    width: 1080px;
+    height: 1080px;
+    overflow: hidden;
+    position: relative;
+    background: #0f172a;
+    color: #ffffff;
+    font-family: CardSans, sans-serif;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .brand { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 56px; }
+  .brand img { width: 60px; height: 60px; border-radius: 14px; border: 2px solid #1e293b; }
+  .brand span { font-family: CardSerif, serif; font-size: 38px; }
+
+  h1 { margin: 30px 0 0; font-size: 80px; line-height: 1; letter-spacing: -1px; }
+  h1 em { font-family: CardSerif, serif; font-weight: 400; color: #22d3ee; }
+  .sub { margin: 18px 0 0; font-size: 28px; color: #cbd5e1; }
+
+  .devices { position: relative; width: 720px; margin: 50px auto 0; text-align: left; }
+  .devices .laptop { width: 640px; margin: 0 auto; }
+  .devices .phone { position: absolute; right: -30px; top: 110px; width: 170px; }
+
+  .tags { display: flex; justify-content: center; gap: 12px; margin-top: 50px; }
+  .tags span {
+    padding: 10px 22px;
+    border: 2px solid #22d3ee;
+    border-radius: 999px;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .bottom {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 26px 0;
+    background: #22d3ee;
+    color: #0f172a;
+    font-size: 32px;
+    font-weight: 700;
+  }
+  .bottom div { display: flex; align-items: center; gap: 12px; }
+</style>
+</head>
+<body>
+  <div class="brand">
+    <img src="../images/logo-512.png" alt="">
+    <span>Asiimwe Allan</span>
+  </div>
+
+  <h1>Your business, <em>everywhere</em></h1>
+  <p class="sub">On every phone, laptop and screen.</p>
+
+  <div class="devices">
+      <div class="laptop">
+        <div class="lid">
+          <div class="desk-screen">
+            <div class="desk-side">
+              <div class="logo"></div>
+              <div class="item on"></div><div class="item"></div><div class="item"></div><div class="item"></div><div class="item"></div>
+            </div>
+            <div class="desk-main">
+              <div class="desk-top"><div class="search"></div><div class="avatar"></div></div>
+              <div class="stats">
+                <div class="stat"><b></b><span></span></div>
+                <div class="stat"><b></b><span></span></div>
+                <div class="stat"><b></b><span></span></div>
+              </div>
+              <div class="chart">
+                <i style="height:40%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:92%"></i><i style="height:72%"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="base"></div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="island"></div>
+          <div class="phone-head"><b></b><span></span></div>
+          <div class="phone-body">
+            <div class="phone-card"><i></i><div><b></b><span></span></div></div>
+            <div class="phone-card"><i></i><div><b></b><span></span></div></div>
+            <div class="phone-card"><i></i><div><b></b><span></span></div></div>
+            <div class="phone-button"></div>
+          </div>
+        </div>
+      </div>
+  </div>
+
+  <div class="tags">
+    <span>Mobile apps</span>
+    <span>Web apps</span>
+    <span>Websites</span>
+    <span>Business systems</span>
+  </div>
+
+  <div class="bottom">
+    <div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</div>
+    <div>asiimwe121.github.io</div>
+  </div>
+</body>
+</html>
