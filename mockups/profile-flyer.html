@@ -1,0 +1,160 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!--
+  Square flyer for the Google Business Profile. 1080 x 1080.
+  Made into a JPG by mockups/render_profile.py
+-->
+<style>
+  @font-face { font-family: CardSerif; src: url(fonts/InstrumentSerif-Italic.ttf); }
+  @font-face { font-family: CardSans; src: url(fonts/InstrumentSans-Regular.ttf); }
+  @font-face { font-family: CardSans; font-weight: 700; src: url(fonts/InstrumentSans-Bold.ttf); }
+
+  html, body { margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    width: 1080px;
+    height: 1080px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    color: #111827;
+    font-family: CardSans, sans-serif;
+  }
+
+  /* Top: navy band with the main message */
+  .top {
+    background: #0f172a;
+    color: #ffffff;
+    padding: 44px 56px 46px;
+  }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 64px; height: 64px; border-radius: 14px; border: 2px solid #1e293b; }
+  .brand span { font-family: CardSerif, serif; font-size: 40px; }
+  .headline {
+    margin: 30px 0 0;
+    font-size: 76px;
+    line-height: 1.02;
+    font-weight: 700;
+    letter-spacing: -1px;
+  }
+  .headline em { font-family: CardSerif, serif; font-weight: 400; color: #22d3ee; }
+  .sub { margin: 18px 0 0; font-size: 28px; color: #cbd5e1; }
+
+  /* Middle: what we build */
+  .services {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 56px 0;
+  }
+  .service { display: flex; align-items: center; gap: 12px; font-size: 25px; font-weight: 700; }
+  .service i {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #22d3ee;
+    color: #0f172a;
+    border-radius: 999px;
+  }
+
+  /* Our work: JusticeLink big on the left, the two websites stacked on the right */
+  /* Fills the space between the services and the bottom band */
+  .work-area { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  .work-label {
+    margin: 0 56px 14px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #0e7490;
+  }
+  .work { display: flex; gap: 16px; padding: 0 56px; align-items: center; }
+  .work img { display: block; border: 1px solid #e5e7eb; border-radius: 14px; }
+  .work .big { width: 616px; }
+  .work .stack { display: flex; flex-direction: column; gap: 14px; }
+  .work .stack img { width: 336px; }
+
+  /* Bottom: cyan band with how to reach us */
+  .bottom {
+    margin-top: auto;
+    background: #22d3ee;
+    color: #0f172a;
+    padding: 26px 56px 30px;
+  }
+  .cta { margin: 0 0 16px; font-size: 34px; font-weight: 700; }
+  .contacts { display: flex; justify-content: space-between; font-size: 25px; font-weight: 700; }
+  .contacts div { display: flex; align-items: center; gap: 10px; }
+  .contacts i {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0f172a;
+    color: #22d3ee;
+    border-radius: 999px;
+  }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="brand">
+      <img src="../images/logo-512.png" alt="">
+      <span>Asiimwe Allan</span>
+    </div>
+    <h1 class="headline">Take your business <em>online</em></h1>
+    <p class="sub">Apps, websites and systems built for you, from idea to launch.</p>
+  </div>
+
+  <div class="services">
+    <div class="service">
+      <i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M11 18h2"></path></svg></i>
+      Mobile apps
+    </div>
+    <div class="service">
+      <i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"></rect><path d="M8 22h8"></path><path d="M12 18v4"></path></svg></i>
+      Web apps
+    </div>
+    <div class="service">
+      <i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"></path></svg></i>
+      Websites
+    </div>
+    <div class="service">
+      <i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg></i>
+      Business systems
+    </div>
+  </div>
+
+  <div class="work-area">
+  <p class="work-label">OUR RECENT WORK</p>
+  <div class="work">
+    <img class="big" src="../images/justicelink-mockup.jpg" alt="">
+    <div class="stack">
+      <img src="../images/raw-technology-mockup.jpg" alt="">
+      <img src="../images/oeuvre-media-mockup.jpg" alt="">
+    </div>
+  </div>
+  </div>
+
+  <div class="bottom">
+    <p class="cta">Talk to us today</p>
+    <div class="contacts">
+      <div>
+        <i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg></i>
+        +256 784 098 559
+      </div>
+      <div>
+        <i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></i>
+        asiimweallan23@gmail.com
+      </div>
+      <div>
+        <i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"></path></svg></i>
+        asiimwe121.github.io
+      </div>
+    </div>
+  </div>
+</body>
+</html>
