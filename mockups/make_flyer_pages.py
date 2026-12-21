@@ -33,15 +33,16 @@ PAGE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{title} – Oeuvre Media</title>
+  <title>{title} – Asiimwe Allan</title>
   <meta name="description" content="We build mobile apps, web apps, websites and business systems.">
   <link rel="icon" href="../favicon.ico" sizes="any">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 
   <!-- How this link looks when shared on WhatsApp and other apps -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Oeuvre Media">
+  <meta property="og:site_name" content="Asiimwe Allan">
   <meta property="og:url" content="{site}/{folder}/">
-  <meta property="og:title" content="{title} – Oeuvre Media">
+  <meta property="og:title" content="{title} – Asiimwe Allan">
   <meta property="og:description" content="We build mobile apps, web apps, websites and business systems. Tap to chat with us.">
   <meta property="og:image" content="{site}/images/{share}">
   <meta property="og:image:width" content="1080">
@@ -58,7 +59,7 @@ PAGE = """<!doctype html>
     }}
     main {{ max-width: 560px; margin: 0 auto; }}
 
-    /* Company logo and name at the top */
+    /* My logo and name at the top */
     .company {{
       display: flex;
       align-items: center;
@@ -68,8 +69,8 @@ PAGE = """<!doctype html>
       color: #0f172a;
       text-decoration: none;
     }}
-    .company img {{ height: 34px; width: auto; }}
-    .company span {{ font-size: 22px; font-weight: 700; letter-spacing: 0.5px; }}
+    .company img {{ height: 44px; width: 44px; border-radius: 10px; }}
+    .company span {{ font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 30px; }}
 
     /* The flyer, with invisible links over the contacts */
     .flyer {{ position: relative; }}
@@ -95,9 +96,9 @@ PAGE = """<!doctype html>
 </head>
 <body>
   <main>
-    <a class="company" href="https://www.oeuvremedia.org">
-      <img src="../images/oeuvre-logo-dark.png" alt="">
-      <span>Oeuvre Media</span>
+    <a class="company" href="../">
+      <img src="../images/logo-512.png" alt="">
+      <span>Asiimwe Allan</span>
     </a>
 
     <div class="flyer">
