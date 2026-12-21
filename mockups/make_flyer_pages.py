@@ -58,6 +58,19 @@ PAGE = """<!doctype html>
     }}
     main {{ max-width: 560px; margin: 0 auto; }}
 
+    /* Company logo and name at the top */
+    .company {{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      color: #0f172a;
+      text-decoration: none;
+    }}
+    .company img {{ height: 34px; width: auto; }}
+    .company span {{ font-size: 22px; font-weight: 700; letter-spacing: 0.5px; }}
+
     /* The flyer, with invisible links over the contacts */
     .flyer {{ position: relative; }}
     .flyer img {{ display: block; width: 100%; height: auto; border-radius: 16px; }}
@@ -82,6 +95,11 @@ PAGE = """<!doctype html>
 </head>
 <body>
   <main>
+    <a class="company" href="https://www.oeuvremedia.org">
+      <img src="../images/oeuvre-logo-dark.png" alt="">
+      <span>Oeuvre Media</span>
+    </a>
+
     <div class="flyer">
       <img src="../images/{image}" alt="{title}. We build mobile apps, web apps, websites and business systems.">
 {spots}
