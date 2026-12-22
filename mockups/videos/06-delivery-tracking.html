@@ -6,7 +6,8 @@
 <link rel="stylesheet" href="common.css">
 <style>
   body { --bg: #fde68a; --ink: #422006; --accent: #a16207; }
-.map { position: absolute; inset: 0; width: 100%; height: 100%; }
+.brand { position: absolute; top: 110px; left: 50%; z-index: 15; transform: translateX(-50%); padding: 14px 28px; background: #0f172a; color: #fff; border-radius: 999px; font-size: 26px; font-weight: 700; white-space: nowrap; }
+  .map { position: absolute; inset: 0; width: 100%; height: 100%; }
   .rider { position: absolute; z-index: 10; width: 90px; height: 90px; margin: -45px 0 0 -45px; display: flex; align-items: center; justify-content: center; background: #facc15; border: 6px solid #fff; border-radius: 50%; font-size: 48px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
   .sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 20; padding: 36px 38px 70px; background: #fff; border-radius: 44px 44px 0 0; box-shadow: 0 -12px 30px rgba(0,0,0,0.15); }
   .eta { margin: 0; font-size: 60px; font-weight: 700; }
@@ -20,25 +21,26 @@
 </style>
 </head>
 <body>
-  <h1 class="hook">Track every <em>delivery</em></h1>
+  <h1 class="hook">Deliver goods? <em>Get a tracking app.</em></h1>
 
   <div class="phone"><div class="screen">
     <div class="island"></div>
     <div class="status" style="color:#0f172a"><span>9:41</span><b></b></div>
 <svg class="map" viewBox="0 0 580 1260"><rect width="580" height="1260" fill="#e5e7eb"/><circle cx="430" cy="160" r="110" fill="#bbf7d0"/><rect x="380" y="760" width="170" height="130" rx="20" fill="#bfdbfe"/><rect x="150" y="320" width="130" height="110" rx="16" fill="#fde68a"/><line x1="0" y1="240" x2="580" y2="280" stroke="#ffffff" stroke-width="22"/><line x1="0" y1="470" x2="580" y2="510" stroke="#ffffff" stroke-width="22"/><line x1="0" y1="700" x2="580" y2="740" stroke="#ffffff" stroke-width="22"/><line x1="0" y1="930" x2="580" y2="970" stroke="#ffffff" stroke-width="22"/><line x1="120" y1="0" x2="80" y2="1260" stroke="#ffffff" stroke-width="22"/><line x1="320" y1="0" x2="280" y2="1260" stroke="#ffffff" stroke-width="22"/><line x1="520" y1="0" x2="480" y2="1260" stroke="#ffffff" stroke-width="22"/><polyline points="70,930 110,700 300,720 320,470 500,490 520,260" fill="none" stroke="#2563eb" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><circle cx="520" cy="260" r="22" fill="#dc2626" stroke="#fff" stroke-width="8"/></svg>
+    <div class="brand">Your Delivery App</div>
     <div class="rider" id="rider">🛵</div>
     <div class="sheet"><p class="eta" id="eta">12 min</p><p class="lbl" id="where">Your order is on the way to Ntinda</p><div class="pbar"><i id="pb"></i></div><div class="drv"><div class="av">👨🏾</div><div><b>Okello David</b><span>Boda · UBP 245K</span></div><em>Call</em></div></div>
     <div class="tap"></div>
     <div class="homebar"></div>
   </div></div>
 
-  <div class="tag"><span>Delivery apps</span></div>
+  <div class="tag"><span>We build delivery apps</span></div>
 
   <div class="end">
     <img class="in" src="../../images/logo-512.png" alt="">
     <p class="nm in">Asiimwe Allan</p>
     <p class="role in">SOFTWARE ENGINEER</p>
-    <p class="svc in">Mobile apps · Web apps · Websites · Business systems</p>
+    <p class="svc in">Apps &amp; websites for your business</p>
     <span class="wa in"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</span>
     <p class="web in">asiimwe121.github.io</p>
   </div>
