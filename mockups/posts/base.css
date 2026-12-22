@@ -1,0 +1,44 @@
+/*
+  Shared parts of the Facebook / WhatsApp posts in this folder.
+  Every post is a square 1080 x 1080. The footer with name and contacts is the same on all of them.
+*/
+@font-face { font-family: CardSerif; src: url(../fonts/InstrumentSerif-Italic.ttf); }
+@font-face { font-family: CardSans; src: url(../fonts/InstrumentSans-Regular.ttf); }
+@font-face { font-family: CardSans; font-weight: 700; src: url(../fonts/InstrumentSans-Bold.ttf); }
+@font-face { font-family: CardMono; font-weight: 700; src: url(../fonts/JetBrainsMono-Bold.ttf); }
+
+html, body { margin: 0; }
+* { box-sizing: border-box; }
+body {
+  width: 1080px;
+  height: 1080px;
+  overflow: hidden;
+  position: relative;
+  font-family: CardSans, sans-serif;
+  color: #0f172a;
+}
+h1, h2, p { margin: 0; }
+.serif { font-family: CardSerif, serif; font-weight: 400; }
+.mono { font-family: CardMono, monospace; }
+
+/* Footer: name on the left, WhatsApp and website on the right */
+.foot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 112px;
+  padding: 0 52px;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font-size: 26px;
+  font-weight: 700;
+}
+.foot img { width: 54px; height: 54px; border-radius: 12px; }
+.foot .nm { font-family: CardSerif, serif; font-weight: 400; font-size: 36px; margin-right: auto; }
+.foot .wa { display: flex; align-items: center; gap: 10px; }
+.foot .wa svg { color: #22c55e; }
+.foot.dark { background: #0f172a; color: #ffffff; }
+.foot.light { background: #ffffff; color: #0f172a; }
+.foot.clear { color: inherit; border-top: 2px solid rgba(255, 255, 255, 0.18); }

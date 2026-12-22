@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Post 6: before and after: paper vs system. 1080 x 1080. Made into a JPG by mockups/render_posts.py -->
+<link rel="stylesheet" href="../devices.css">
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: #ffffff; }
+  .half { position: absolute; left: 0; right: 0; height: 484px; padding: 64px 80px; }
+  .top { top: 0; background: #fee2e2; }
+  .bottom { top: 484px; background: #dcfce7; }
+  .label { display: inline-flex; align-items: center; gap: 10px; padding: 10px 22px; border-radius: 999px; font-size: 26px; font-weight: 700; color: #ffffff; }
+  .top .label { background: #dc2626; }
+  .bottom .label { background: #16a34a; }
+  h1 { margin-top: 26px; width: 560px; font-size: 76px; line-height: 1.02; letter-spacing: -2px; }
+  .top h1 { color: #7f1d1d; }
+  .bottom h1 { color: #14532d; }
+  /* paper notebook */
+  .paper { position: absolute; right: 100px; top: 70px; width: 300px; height: 340px; background: #fffbeb; border-radius: 10px; transform: rotate(-6deg); box-shadow: 0 18px 36px rgba(127, 29, 29, 0.2); padding: 40px 32px; }
+  .paper i { display: block; height: 4px; margin-bottom: 30px; background: #fca5a5; border-radius: 2px; }
+  .paper i:nth-child(2n) { width: 70%; }
+  .paper::after { content: "?"; position: absolute; right: -30px; top: -40px; width: 90px; height: 90px; display: flex; align-items: center; justify-content: center; background: #dc2626; color: #ffffff; border-radius: 50%; font-size: 60px; font-weight: 700; }
+  .art { position: absolute; right: 70px; top: 90px; width: 380px; --accent: #16a34a; }
+  .art .laptop { width: 380px; }
+  .swap { position: absolute; left: 50%; top: 484px; width: 110px; height: 110px; margin: -55px 0 0 -55px; display: flex; align-items: center; justify-content: center; background: #0f172a; color: #ffffff; border-radius: 50%; transform: rotate(90deg); z-index: 2; }
+</style>
+</head>
+<body>
+<div class="half top">
+    <span class="label"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg> BEFORE</span>
+    <h1>Still keeping records on paper?</h1>
+    <div class="paper"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="swap"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></div>
+  <div class="half bottom">
+    <span class="label"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg> AFTER</span>
+    <h1>One system that keeps it all for you.</h1>
+    <div class="art"><div class="laptop">
+  <div class="lid"><div class="desk-screen">
+    <div class="desk-side"><div class="logo"></div><div class="item on"></div><div class="item"></div><div class="item"></div><div class="item"></div><div class="item"></div></div>
+    <div class="desk-main">
+      <div class="desk-top"><div class="search"></div><div class="avatar"></div></div>
+      <div class="stats"><div class="stat"><b></b><span></span></div><div class="stat"><b></b><span></span></div><div class="stat"><b></b><span></span></div></div>
+      <div class="chart"><i style="height:40%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:92%"></i><i style="height:72%"></i></div>
+    </div>
+  </div></div>
+  <div class="base"></div>
+</div></div>
+  </div>
+  <div class="foot dark">
+    <img src="../../images/logo-512.png" alt="">
+    <span class="nm">Asiimwe Allan</span>
+    <span class="wa"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</span>
+    <span>asiimwe121.github.io</span>
+  </div>
+</body>
+</html>
