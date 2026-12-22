@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Video 6: Google Business Profile on the map. Transition: doors. 1080 x 1920, 14 seconds. Filmed by mockups/render_videos.py -->
+<link rel="stylesheet" href="../videos/common.css">
+<link rel="stylesheet" href="common2.css">
+<style>
+  body { --bg: #fde68a; --ink: #422006; --accent: #a16207; }
+  .laptop .screen { width: 100%; height: auto; }
+.map { position: relative; height: 700px; }
+  .map svg { position: absolute; top: 0; left: 0; width: 580px; height: 640px; }
+  .map .sb { position: absolute; top: 10px; left: 24px; right: 24px; z-index: 5; padding: 22px 26px; background: #fff; border-radius: 40px; box-shadow: 0 4px 16px rgba(0,0,0,0.15); font-size: 26px; }
+  .pin { position: absolute; font-size: 44px; font-style: normal; opacity: 0.55; }
+  .mine { position: absolute; left: 270px; top: 300px; font-size: 110px; transform-origin: 50% 100%; }
+  .card { position: absolute; left: 0; right: 0; bottom: 0; padding: 34px 34px 70px; background: #fff; border-radius: 40px 40px 0 0; box-shadow: 0 -12px 30px rgba(0,0,0,0.12); font-size: 24px; color: #64748b; transform: translateY(100%); }
+  .card b { display: block; font-size: 42px; color: #0f172a; }
+  .card .st { display: block; margin: 6px 0; color: #b45309; font-weight: 700; }
+  .bt { display: flex; gap: 12px; margin-top: 22px; }
+  .bt em { flex: 1; padding: 18px 0; text-align: center; background: #f0fdf4; color: #15803d; border-radius: 16px; font-style: normal; font-weight: 700; font-size: 22px; }
+  .gb { padding: 10px 36px; }
+  .gb h2 { margin: 10px 0 20px; font-size: 44px; }
+  .s { display: flex; justify-content: space-between; align-items: center; padding: 34px 28px; margin-bottom: 16px; background: #fefce8; border-radius: 24px; font-size: 28px; font-weight: 700; }
+  .s b { font-size: 54px; }
+  .rv { margin-top: 20px; padding: 30px; background: #f8fafc; border-radius: 24px; font-size: 28px; opacity: 0; }
+  .rv span { display: block; color: #f59e0b; font-size: 36px; }
+  .rv b { display: block; margin-top: 10px; font-size: 22px; color: #64748b; }
+</style>
+</head>
+<body>
+  <div class="layer" id="L1" style="--bg:#bbf7d0; --ink:#052e16; background:#bbf7d0">
+    <h1 class="hook">Be found <em>on the map</em></h1>
+    <div class="phone device"><div class="screen"><div class="island"></div><div class="status" style="color:#0f172a"><span>9:41</span><b></b></div><div class="map"><div class="sb">Search: bakery near me</div>
+        <svg viewBox="0 0 580 640"><rect width="580" height="640" fill="#e5e7eb"/><circle cx="460" cy="160" r="90" fill="#bbf7d0"/><rect x="60" y="420" width="160" height="110" rx="16" fill="#bfdbfe"/>
+        <path d="M0 240 L580 300 M0 470 L580 520 M150 0 L120 640 M380 0 L350 640" stroke="#fff" stroke-width="22"/></svg><i class="pin" style="left:446px;top:433px">📍</i><i class="pin" style="left:460px;top:181px">📍</i><i class="pin" style="left:288px;top:530px">📍</i><i class="pin" style="left:173px;top:158px">📍</i><i class="pin" style="left:40px;top:214px">📍</i><div class="mine" id="mine">📍</div></div>
+        <div class="card" id="card"><b>Your Business</b><span class="st">★★★★★ 4.9 (128 reviews)</span><span>Bakery · Open now</span><div class="bt"><em id="callb">📞 Call</em><em>🧭 Directions</em><em>🌐 Website</em></div></div><div class="tap"></div><div class="homebar"></div></div></div>
+    <div class="tag"><span>Google Business Profile</span></div>
+  </div>
+  <div class="layer" id="L2" style="--bg:#fde68a; --ink:#422006; background:#fde68a">
+    <h1 class="hook">More calls, visits <em>&amp; reviews</em></h1>
+    <div class="phone device"><div class="screen"><div class="island"></div><div class="status" style="color:#0f172a"><span>9:41</span><b></b></div><div class="gb"><h2>This month</h2>
+        <div class="s"><span>📞 Calls</span><b id="g1">0</b></div><div class="s"><span>🧭 Direction requests</span><b id="g2">0</b></div><div class="s"><span>👀 Profile views</span><b id="g3">0</b></div>
+        <div class="rv" id="rv"><span>★★★★★</span>"Best bread in town, friendly staff!"<b>– New review</b></div></div><div class="tap"></div><div class="homebar"></div></div></div>
+    <div class="tag"><span>We set up your Google Business Profile</span></div>
+  </div>
+
+  <div class="end">
+    <img class="in" src="../../images/logo-512.png" alt="">
+    <p class="nm in">Asiimwe Allan</p>
+    <p class="role in">SOFTWARE ENGINEER</p>
+    <p class="svc in">Websites, apps &amp; digital marketing</p>
+    <span class="wa in"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</span>
+    <p class="web in">asiimwe121.github.io</p>
+  </div>
+
+<script src="common2.js"></script>
+<script>
+window.TRANSITION = 'doors';
+window.scene = function (t) {
+  const d = prog(t, 1.5, 2.1);
+  css('#mine', { transform: `translateY(${(1 - ease(d)) * -300}px) scale(${d > 0 ? 1 + 0.2 * Math.sin(prog(t, 2.1, 2.5) * Math.PI) : 0})` });
+  css('#card', { transform: `translateY(${100 - 100 * ease(prog(t, 2.6, 3.1))}%)` });
+  taps('#L1', t, [[4.4, '#callb']]);
+  $('#g1').textContent = Math.round(count(t, 6.2, 8.4, 0, 214));
+  $('#g2').textContent = Math.round(count(t, 6.4, 8.6, 0, 389));
+  $('#g3').textContent = money(count(t, 6.6, 8.8, 0, 5120));
+  appear('#rv', t, 8.9, 40);
+};
+</script>
+</body>
+</html>

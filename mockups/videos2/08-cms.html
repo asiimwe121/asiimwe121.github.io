@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Video 8: CMS: edit your website yourself. Transition: blur. 1080 x 1920, 14 seconds. Filmed by mockups/render_videos.py -->
+<link rel="stylesheet" href="../videos/common.css">
+<link rel="stylesheet" href="common2.css">
+<style>
+  body { --bg: #fef3c7; --ink: #422006; --accent: #6d28d9; }
+  .laptop .screen { width: 100%; height: auto; }
+.ed { display: flex; height: 100%; }
+  .side { width: 200px; padding: 22px 16px; background: #1e1b4b; color: #c7d2fe; font-size: 22px; }
+  .side b { display: block; margin-bottom: 14px; color: #fff; }
+  .side span { display: block; padding: 10px 12px; border-radius: 10px; margin-bottom: 4px; }
+  .side .on { background: #6d28d9; color: #fff; }
+  .form { flex: 1; padding: 24px 30px; font-size: 22px; color: #475569; }
+  .form label { display: block; margin: 10px 0 8px; font-weight: 700; }
+  .in1 { display: flex; align-items: center; height: 66px; padding: 0 18px; border: 3px solid #6d28d9; border-radius: 12px; font-size: 26px; color: #0f172a; }
+  .cur { width: 3px; height: 32px; margin-left: 3px; background: #0f172a; }
+  .sw { display: flex; gap: 14px; }
+  .sw i { width: 54px; height: 54px; border-radius: 12px; }
+  .pub { margin-top: 30px; width: 220px; padding: 18px; text-align: center; background: #6d28d9; color: #fff; border-radius: 12px; font-weight: 700; font-size: 24px; }
+  .live { padding: 0 26px; }
+  .ban { display: flex; align-items: center; gap: 20px; padding: 46px 30px; background: #f59e0b; color: #fff; border-radius: 28px; font-size: 40px; }
+  .ban span { font-size: 90px; }
+  .g { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+  .g div { height: 220px; display: flex; align-items: center; justify-content: center; font-size: 100px; background: #fef3c7; border-radius: 24px; }
+  .toast { position: absolute; left: 30px; right: 30px; bottom: 70px; padding: 26px; text-align: center; background: #0f172a; color: #fff; border-radius: 22px; font-size: 28px; font-weight: 700; opacity: 0; }
+</style>
+</head>
+<body>
+  <div class="layer" id="L1" style="--bg:#ddd6fe; --ink:#2e1065; background:#ddd6fe">
+    <h1 class="hook">Change your website <em>yourself</em></h1>
+    <div class="laptop device"><div class="lid"><div class="screen"><div class="bbar"><i style="background:#f87171"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i><span class="u">yourbusiness.ug/admin</span></div><div class="ed"><div class="side"><b>Pages</b><span class="on">Home</span><span>Products</span><span>About</span><span>Contact</span></div>
+        <div class="form"><label>Banner title</label><div class="in1"><span id="tt"></span><i class="cur"></i></div>
+        <label>Banner colour</label><div class="sw"><i style="background:#ef4444"></i><i style="background:#f59e0b" id="sw2"></i><i style="background:#10b981"></i><i style="background:#6366f1"></i></div>
+        <div class="pub" id="pub">Publish</div></div></div><div class="tap"></div></div></div><div class="base"></div></div>
+    <div class="tag"><span>No coding needed</span></div>
+  </div>
+  <div class="layer" id="L2" style="--bg:#fef3c7; --ink:#422006; background:#fef3c7">
+    <h1 class="hook">Live in <em>seconds</em></h1>
+    <div class="phone device"><div class="screen"><div class="island"></div><div class="status" style="color:#0f172a"><span>9:41</span><b></b></div><div class="purl">yourbusiness.ug</div><div class="live"><div class="ban" id="ban"><span>🎄</span><b>Christmas sale: 30% off</b></div>
+        <div class="g"><div>👗</div><div>👟</div><div>👜</div><div>⌚</div></div></div>
+        <div class="toast" id="toast">✓ Your changes are live</div><div class="tap"></div><div class="homebar"></div></div></div>
+    <div class="tag"><span>We build websites you can update</span></div>
+  </div>
+
+  <div class="end">
+    <img class="in" src="../../images/logo-512.png" alt="">
+    <p class="nm in">Asiimwe Allan</p>
+    <p class="role in">SOFTWARE ENGINEER</p>
+    <p class="svc in">Websites, apps &amp; digital marketing</p>
+    <span class="wa in"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</span>
+    <p class="web in">asiimwe121.github.io</p>
+  </div>
+
+<script src="common2.js"></script>
+<script>
+window.TRANSITION = 'blur';
+window.scene = function (t) {
+  const s = 'Christmas sale: 30% off';
+  $('#tt').textContent = s.slice(0, Math.floor(s.length * prog(t, 1.4, 3.2)));
+  css('.cur', { opacity: Math.floor(t * 3) % 2 ? 0.2 : 1 });
+  css('#sw2', { outline: t > 3.6 ? '5px solid #0f172a' : 'none', outlineOffset: '3px' });
+  taps('#L1', t, [[3.6, '#sw2'], [4.5, '#pub']]);
+  pop($('#ban'), t, 6.2, 0.5);
+  appear('#toast', t, 7.0, 30);
+};
+</script>
+</body>
+</html>

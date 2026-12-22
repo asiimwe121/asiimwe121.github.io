@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Video 5: SEO: from page 3 to the top. Transition: flip. 1080 x 1920, 14 seconds. Filmed by mockups/render_videos.py -->
+<link rel="stylesheet" href="../videos/common.css">
+<link rel="stylesheet" href="common2.css">
+<style>
+  body { --bg: #a7f3d0; --ink: #022c22; --accent: #047857; }
+  .laptop .screen { width: 100%; height: auto; }
+.sr { padding: 10px 30px; }
+  .sb { padding: 26px 30px; border-radius: 46px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); font-size: 28px; }
+  .pg { margin: 20px 4px; font-size: 24px; color: #64748b; }
+  .r { padding: 22px 6px; border-bottom: 2px solid #f1f5f9; font-size: 22px; color: #15803d; }
+  .r b { display: block; font-size: 30px; color: #1d4ed8; }
+  .r.me { padding: 22px; background: #fff7ed; border: 4px solid #f97316; border-radius: 20px; }
+  .nobody { margin-top: 40px; text-align: center; font-size: 30px; color: #64748b; }
+  .rank { display: flex; align-items: baseline; justify-content: center; gap: 6px; margin: 10px 0; font-weight: 700; }
+  .rank span { font-size: 80px; color: #64748b; }
+  .rank b { font-size: 200px; line-height: 1; color: #059669; }
+  .rank em { font-style: normal; font-size: 60px; color: #059669; }
+  .vis { padding: 26px; background: #ecfdf5; border-radius: 24px; font-size: 24px; color: #065f46; }
+  .vis b { display: block; font-size: 56px; color: #0f172a; }
+  .line svg { width: 100%; height: 170px; }
+  .top { margin-top: 26px; background: #ecfdf5 !important; border-color: #059669 !important; opacity: 0; }
+</style>
+</head>
+<body>
+  <div class="layer" id="L1" style="--bg:#fed7aa; --ink:#431407; background:#fed7aa">
+    <h1 class="hook">Customers can't find you? <em>Let's fix that.</em></h1>
+    <div class="phone device"><div class="screen"><div class="island"></div><div class="status" style="color:#0f172a"><span>9:41</span><b></b></div><div class="sr"><div class="sb">web design kampala</div><p class="pg">Page 3 of results</p>
+        <div class="r"><b>Result 21</b><span>example-one.com</span></div><div class="r"><b>Result 22</b><span>example-two.ug</span></div>
+        <div class="r"><b>Result 23</b><span>example-three.com</span></div><div class="r me"><b>Your Business</b><span>yourbusiness.ug</span></div>
+        <div class="r"><b>Result 25</b><span>example-five.org</span></div><p class="nobody">😴 Nobody scrolls this far</p></div><div class="tap"></div><div class="homebar"></div></div></div>
+    <div class="tag"><span>Your business on page 3</span></div>
+  </div>
+  <div class="layer" id="L2" style="--bg:#a7f3d0; --ink:#022c22; background:#a7f3d0">
+    <h1 class="hook">Rank higher with <em>SEO</em></h1>
+    <div class="phone device"><div class="screen"><div class="island"></div><div class="status" style="color:#0f172a"><span>9:41</span><b></b></div><div class="sr"><div class="sb">web design kampala</div><p class="pg">Your position on search</p>
+        <div class="rank"><span>#</span><b id="rank">24</b><em id="arrow">▲</em></div>
+        <div class="vis"><span>Website visitors per month</span><b id="vis">120</b><div class="line"><svg viewBox="0 0 500 200" preserveAspectRatio="none"><polyline id="pl" fill="none" stroke="#059669" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" points=""/></svg></div></div>
+        <div class="top r me" id="top1"><b>Your Business</b><span>yourbusiness.ug · #1 result</span></div></div><div class="tap"></div><div class="homebar"></div></div></div>
+    <div class="tag"><span>We do SEO for your website</span></div>
+  </div>
+
+  <div class="end">
+    <img class="in" src="../../images/logo-512.png" alt="">
+    <p class="nm in">Asiimwe Allan</p>
+    <p class="role in">SOFTWARE ENGINEER</p>
+    <p class="svc in">Websites, apps &amp; digital marketing</p>
+    <span class="wa in"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</span>
+    <p class="web in">asiimwe121.github.io</p>
+  </div>
+
+<script src="common2.js"></script>
+<script>
+window.TRANSITION = 'flip';
+window.scene = function (t) {
+  const k = ease(prog(t, 6.3, 8.6));
+  $('#rank').textContent = Math.max(1, Math.round(24 - 23 * k));
+  $('#vis').textContent = money(120 + 2880 * k);
+  const pts = [];
+  for (let i = 0; i <= 20; i++) { const x = i / 20; if (x > k) break; pts.push(`${x * 500},${190 - 170 * Math.pow(x, 1.6)}`); }
+  $('#pl').setAttribute('points', pts.join(' '));
+  css('#arrow', { transform: `translateY(${-Math.abs(Math.sin(t * 6)) * 12}px)` });
+  appear('#top1', t, 8.8, 30);
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Video 3: search ads: be first, pay per click. Transition: circle. 1080 x 1920, 14 seconds. Filmed by mockups/render_videos.py -->
+<link rel="stylesheet" href="../videos/common.css">
+<link rel="stylesheet" href="common2.css">
+<style>
+  body { --bg: #fef08a; --ink: #422006; --accent: #1d4ed8; }
+  .laptop .screen { width: 100%; height: auto; }
+.srch { padding: 10px 28px; }
+  .sb { display: flex; align-items: center; height: 92px; padding: 0 30px; border-radius: 46px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); font-size: 30px; }
+  .cur { width: 4px; height: 40px; margin-left: 4px; background: #1d4ed8; }
+  .res { margin-top: 26px; padding: 26px; border-radius: 22px; font-size: 24px; color: #475569; opacity: 0; }
+  .res b { display: block; font-size: 32px; color: #1d4ed8; }
+  .res span { color: #15803d; }
+  .res p { margin: 6px 0 0; }
+  .ad { border: 4px solid #1d4ed8; }
+  .sp { margin: 0 0 8px !important; font-weight: 700; color: #0f172a; }
+  .cta { display: inline-block; margin-top: 16px; padding: 14px 26px; background: #1d4ed8; color: #fff; border-radius: 16px; font-weight: 700; }
+  .ads { padding: 10px 36px; }
+  .ads h2 { margin: 10px 0 24px; font-size: 42px; }
+  .big { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .big div { padding: 28px; background: #fefce8; border-radius: 24px; font-size: 26px; color: #713f12; }
+  .big b { display: block; font-size: 70px; color: #0f172a; }
+  .chart { display: flex; align-items: flex-end; gap: 16px; height: 360px; margin-top: 30px; padding: 24px; background: #f8fafc; border-radius: 24px; }
+  .chart i { flex: 1; height: 0; background: #1d4ed8; border-radius: 10px 10px 4px 4px; }
+  .cost { margin-top: 26px; padding: 26px; background: #eff6ff; border-radius: 22px; font-size: 26px; }
+  .cost b { display: block; font-size: 32px; }
+</style>
+</head>
+<body>
+  <div class="layer" id="L1" style="--bg:#bfdbfe; --ink:#0c4a6e; background:#bfdbfe">
+    <h1 class="hook">Show up first <em>on Google</em></h1>
+    <div class="phone device"><div class="screen"><div class="island"></div><div class="status" style="color:#0f172a"><span>9:41</span><b></b></div><div class="srch"><div class="sb"><span id="q"></span><i class="cur"></i></div>
+        <div class="res ad" id="ad"><p class="sp">Sponsored</p><b>Your Business – Kampala</b><span>yourbusiness.ug</span><p>Fast delivery · Great prices · Call today</p><div class="cta">📞 Call</div></div>
+        <div class="res" id="r1"><b>Other shop A</b><span>othershop.com</span><p>…</p></div>
+        <div class="res" id="r2"><b>Other shop B</b><span>shopb.co.ug</span><p>…</p></div></div><div class="tap"></div><div class="homebar"></div></div></div>
+    <div class="tag"><span>Google Ads</span></div>
+  </div>
+  <div class="layer" id="L2" style="--bg:#fef08a; --ink:#422006; background:#fef08a">
+    <h1 class="hook">Pay only when <em>they click</em></h1>
+    <div class="phone device"><div class="screen"><div class="island"></div><div class="status" style="color:#0f172a"><span>9:41</span><b></b></div><div class="ads"><h2>Your ads this week</h2>
+        <div class="big"><div><span>Clicks</span><b id="clk">0</b></div><div><span>Calls</span><b id="cal">0</b></div></div>
+        <div class="chart"><i data-h="30"></i><i data-h="45"></i><i data-h="40"></i><i data-h="62"></i><i data-h="70"></i><i data-h="85"></i><i data-h="96"></i></div>
+        <div class="cost">Budget you choose <b>from UGX 20,000 / day</b></div></div><div class="tap"></div><div class="homebar"></div></div></div>
+    <div class="tag"><span>We run your Google Ads</span></div>
+  </div>
+
+  <div class="end">
+    <img class="in" src="../../images/logo-512.png" alt="">
+    <p class="nm in">Asiimwe Allan</p>
+    <p class="role in">SOFTWARE ENGINEER</p>
+    <p class="svc in">Websites, apps &amp; digital marketing</p>
+    <span class="wa in"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</span>
+    <p class="web in">asiimwe121.github.io</p>
+  </div>
+
+<script src="common2.js"></script>
+<script>
+window.TRANSITION = 'circle';
+window.scene = function (t) {
+  const q = 'shoes near me';
+  $('#q').textContent = q.slice(0, Math.floor(q.length * prog(t, 1.3, 2.4)));
+  appear('#ad', t, 2.7, 40); appear('#r1', t, 3.0, 40); appear('#r2', t, 3.2, 40);
+  taps('#L1', t, [[4.4, '.cta']]);
+  $('#clk').textContent = Math.round(count(t, 6.2, 8.6, 0, 1248));
+  $('#cal').textContent = Math.round(count(t, 6.4, 8.8, 0, 86));
+  $$('#L2 .chart i').forEach((el, i) => css(el, { height: el.dataset.h * ease(prog(t, 6.3 + i * 0.12, 7.1 + i * 0.12)) + '%' }));
+};
+</script>
+</body>
+</html>
