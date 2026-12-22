@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Video 5: salon app: book a service. 1080 x 1920, 14 seconds. Filmed by mockups/render_videos.py -->
+<link rel="stylesheet" href="common.css">
+<style>
+  body { --bg: #c084fc; --ink: #2e1065; --accent: #7e22ce; }
+.pg { position: absolute; inset: 96px 0 0; padding: 10px 38px; background: #fff; }
+  .pg h2 { margin: 0; font-size: 44px; }
+  .lbl { margin: 8px 0 24px; font-size: 26px; color: #64748b; }
+  .sv { display: flex; align-items: center; gap: 20px; padding: 22px 0; border-bottom: 2px solid #f1f5f9; }
+  .sv .ic { width: 110px; height: 110px; flex: none; display: flex; align-items: center; justify-content: center; font-size: 62px; background: #faf5ff; border-radius: 26px; }
+  .sv .tx { flex: 1; font-size: 24px; color: #64748b; }
+  .sv b { display: block; font-size: 30px; color: #0f172a; }
+  .sv em { font-style: normal; font-weight: 700; font-size: 26px; color: #7e22ce; }
+  .days { display: flex; gap: 12px; margin-top: 22px; }
+  .d { flex: 1; padding: 18px 0; text-align: center; border: 3px solid #e2e8f0; border-radius: 22px; font-size: 22px; color: #64748b; }
+  .d b { display: block; font-size: 36px; color: #0f172a; }
+  .d.on { background: #7e22ce; border-color: #7e22ce; color: #f3e8ff; }
+  .d.on b { color: #fff; }
+  .slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 22px; }
+  .slots span { padding: 24px 0; text-align: center; border: 3px solid #e2e8f0; border-radius: 20px; font-size: 28px; font-weight: 700; }
+  .slots span.on { background: #7e22ce; border-color: #7e22ce; color: #fff; }
+  .btn { margin-top: 40px; padding: 30px; text-align: center; background: #7e22ce; color: #fff; border-radius: 24px; font-size: 32px; font-weight: 700; }
+  .btn2 { margin-top: 40px; padding: 26px 50px; border: 3px solid #7e22ce; color: #7e22ce; border-radius: 24px; font-size: 30px; font-weight: 700; }
+  #when, #okp { opacity: 0; }
+  #okp { display: flex; flex-direction: column; align-items: center; padding-top: 200px; text-align: center; }
+  .ok { width: 190px; height: 190px; margin-bottom: 40px; display: flex; align-items: center; justify-content: center; background: #16a34a; color: #fff; border-radius: 50%; font-size: 110px; font-weight: 700; }
+</style>
+</head>
+<body>
+  <h1 class="hook">Bookings while you <em>work</em></h1>
+
+  <div class="phone"><div class="screen">
+    <div class="island"></div>
+    <div class="status" style="color:#0f172a"><span>9:41</span><b></b></div>
+<div class="notif" id="nt"><div class="ic" style="background:#f3e8ff">📅</div><div><b>New booking: Joan</b>Hair braiding · Sat 9, 10:00 am</div></div>
+    <div class="pg" id="list"><h2>Glow Beauty Salon</h2><p class="lbl">Kisementi · Open till 8 pm</p><div class="sv" id="sv0"><div class="ic">💇🏾‍♀️</div><div class="tx"><b>Hair braiding</b><span>2 hrs</span></div><em>UGX 60,000</em></div><div class="sv" id="sv1"><div class="ic">💈</div><div class="tx"><b>Haircut & shave</b><span>45 min</span></div><em>UGX 15,000</em></div><div class="sv" id="sv2"><div class="ic">💅🏾</div><div class="tx"><b>Manicure</b><span>40 min</span></div><em>UGX 25,000</em></div><div class="sv" id="sv3"><div class="ic">💆🏾‍♀️</div><div class="tx"><b>Massage</b><span>1 hr</span></div><em>UGX 70,000</em></div></div>
+    <div class="pg" id="when"><p class="lbl">Hair braiding · UGX 60,000</p><h2>Pick a day</h2><div class="days"><div class="d" id="d0"><span>Wed</span><b>6</b></div><div class="d" id="d1"><span>Thu</span><b>7</b></div><div class="d" id="d2"><span>Fri</span><b>8</b></div><div class="d" id="d3"><span>Sat</span><b>9</b></div><div class="d" id="d4"><span>Sun</span><b>10</b></div></div><h2 style="margin-top:40px">Pick a time</h2><div class="slots"><span id="t0">9:00</span><span id="t1">10:00</span><span id="t2">11:00</span><span id="t3">12:00</span><span id="t4">2:00</span><span id="t5">3:00</span><span id="t6">4:00</span><span id="t7">5:00</span><span id="t8">6:00</span></div><div class="btn" id="conf">Confirm booking</div></div>
+    <div class="pg" id="okp"><div class="ok" id="ok">✓</div><h2>You're booked!</h2><p class="lbl">Hair braiding · Sat 9 Jan, 10:00 am</p><div class="btn2">Add to calendar</div></div>
+    <div class="tap"></div>
+    <div class="homebar"></div>
+  </div></div>
+
+  <div class="tag"><span>Booking apps</span></div>
+
+  <div class="end">
+    <img class="in" src="../../images/logo-512.png" alt="">
+    <p class="nm in">Asiimwe Allan</p>
+    <p class="role in">SOFTWARE ENGINEER</p>
+    <p class="svc in">Mobile apps · Web apps · Websites · Business systems</p>
+    <span class="wa in"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</span>
+    <p class="web in">asiimwe121.github.io</p>
+  </div>
+
+<script src="common.js"></script>
+<script>
+window.scene = function (t) {
+  css('#sv0', { background: t > 2.4 && t < 2.9 ? '#faf5ff' : 'transparent' });
+  css('#when', { opacity: prog(t, 2.8, 3.1) });
+  $('#d3').className = t >= 3.8 ? 'd on' : 'd';
+  $('#t1').className = t >= 4.8 ? 'on' : '';
+  css('#okp', { opacity: prog(t, 6.2, 6.5) });
+  pop($('#ok'), t, 6.4);
+  notif($('#nt'), t, 7.8, 9.8);
+  taps(t, [[2.4, '#sv0'], [3.8, '#d3'], [4.8, '#t1'], [6.0, '#conf']]);
+};
+</script>
+</body>
+</html>

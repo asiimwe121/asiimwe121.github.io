@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Video 6: delivery app: rider moving on a map. 1080 x 1920, 14 seconds. Filmed by mockups/render_videos.py -->
+<link rel="stylesheet" href="common.css">
+<style>
+  body { --bg: #fde68a; --ink: #422006; --accent: #a16207; }
+.map { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .rider { position: absolute; z-index: 10; width: 90px; height: 90px; margin: -45px 0 0 -45px; display: flex; align-items: center; justify-content: center; background: #facc15; border: 6px solid #fff; border-radius: 50%; font-size: 48px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 20; padding: 36px 38px 70px; background: #fff; border-radius: 44px 44px 0 0; box-shadow: 0 -12px 30px rgba(0,0,0,0.15); }
+  .eta { margin: 0; font-size: 60px; font-weight: 700; }
+  .lbl { margin: 6px 0 0; font-size: 26px; color: #64748b; }
+  .pbar { height: 14px; margin: 26px 0; background: #f1f5f9; border-radius: 7px; overflow: hidden; }
+  .pbar i { display: block; height: 100%; width: 0; background: #eab308; }
+  .drv { display: flex; align-items: center; gap: 20px; padding: 22px; background: #f8fafc; border-radius: 24px; font-size: 24px; color: #64748b; }
+  .drv .av { width: 84px; height: 84px; display: flex; align-items: center; justify-content: center; font-size: 48px; background: #fef3c7; border-radius: 50%; }
+  .drv b { display: block; font-size: 30px; color: #0f172a; }
+  .drv em { margin-left: auto; padding: 16px 28px; background: #22c55e; color: #fff; border-radius: 18px; font-style: normal; font-weight: 700; font-size: 26px; }
+</style>
+</head>
+<body>
+  <h1 class="hook">Track every <em>delivery</em></h1>
+
+  <div class="phone"><div class="screen">
+    <div class="island"></div>
+    <div class="status" style="color:#0f172a"><span>9:41</span><b></b></div>
+<svg class="map" viewBox="0 0 580 1260"><rect width="580" height="1260" fill="#e5e7eb"/><circle cx="430" cy="160" r="110" fill="#bbf7d0"/><rect x="380" y="760" width="170" height="130" rx="20" fill="#bfdbfe"/><rect x="150" y="320" width="130" height="110" rx="16" fill="#fde68a"/><line x1="0" y1="240" x2="580" y2="280" stroke="#ffffff" stroke-width="22"/><line x1="0" y1="470" x2="580" y2="510" stroke="#ffffff" stroke-width="22"/><line x1="0" y1="700" x2="580" y2="740" stroke="#ffffff" stroke-width="22"/><line x1="0" y1="930" x2="580" y2="970" stroke="#ffffff" stroke-width="22"/><line x1="120" y1="0" x2="80" y2="1260" stroke="#ffffff" stroke-width="22"/><line x1="320" y1="0" x2="280" y2="1260" stroke="#ffffff" stroke-width="22"/><line x1="520" y1="0" x2="480" y2="1260" stroke="#ffffff" stroke-width="22"/><polyline points="70,930 110,700 300,720 320,470 500,490 520,260" fill="none" stroke="#2563eb" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><circle cx="520" cy="260" r="22" fill="#dc2626" stroke="#fff" stroke-width="8"/></svg>
+    <div class="rider" id="rider">🛵</div>
+    <div class="sheet"><p class="eta" id="eta">12 min</p><p class="lbl" id="where">Your order is on the way to Ntinda</p><div class="pbar"><i id="pb"></i></div><div class="drv"><div class="av">👨🏾</div><div><b>Okello David</b><span>Boda · UBP 245K</span></div><em>Call</em></div></div>
+    <div class="tap"></div>
+    <div class="homebar"></div>
+  </div></div>
+
+  <div class="tag"><span>Delivery apps</span></div>
+
+  <div class="end">
+    <img class="in" src="../../images/logo-512.png" alt="">
+    <p class="nm in">Asiimwe Allan</p>
+    <p class="role in">SOFTWARE ENGINEER</p>
+    <p class="svc in">Mobile apps · Web apps · Websites · Business systems</p>
+    <span class="wa in"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6L3 21z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.4-1.8-.9-.8.8a4 4 0 0 1-2-2l.8-.8-.9-1.8L9 9.5z"></path></svg>+256 784 098 559</span>
+    <p class="web in">asiimwe121.github.io</p>
+  </div>
+
+<script src="common.js"></script>
+<script>
+const ROUTE = [[70, 930], [110, 700], [300, 720], [320, 470], [500, 490], [520, 260]];
+function along(k) {
+  const seg = []; let total = 0;
+  for (let i = 1; i < ROUTE.length; i++) { const d = Math.hypot(ROUTE[i][0] - ROUTE[i-1][0], ROUTE[i][1] - ROUTE[i-1][1]); seg.push(d); total += d; }
+  let left = k * total;
+  for (let i = 0; i < seg.length; i++) {
+    if (left <= seg[i]) { const f = left / seg[i]; return [ROUTE[i][0] + (ROUTE[i+1][0] - ROUTE[i][0]) * f, ROUTE[i][1] + (ROUTE[i+1][1] - ROUTE[i][1]) * f]; }
+    left -= seg[i];
+  }
+  return ROUTE[ROUTE.length - 1];
+}
+window.scene = function (t) {
+  const k = prog(t, 1.6, 9.0);
+  const [x, y] = along(k);
+  css('#rider', { left: x + 'px', top: y + 'px' });
+  const mins = Math.max(1, Math.ceil(12 * (1 - k)));
+  const done = t >= 9.2;
+  $('#eta').textContent = done ? 'Delivered ✓' : mins + ' min';
+  css('#eta', { color: done ? '#16a34a' : '#0f172a' });
+  $('#where').textContent = done ? 'Enjoy your order!' : 'Your order is on the way to Ntinda';
+  css('#pb', { width: (done ? 100 : k * 100) + '%' });
+};
+</script>
+</body>
+</html>
