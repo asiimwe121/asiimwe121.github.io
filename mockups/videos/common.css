@@ -121,4 +121,7 @@ body {
 .end .role { margin-top: 18px; font-size: 40px; font-weight: 700; letter-spacing: 7px; color: var(--accent); }
 .end .svc { margin-top: 44px; font-size: 38px; color: #334155; }
 .end .wa { margin-top: 70px; display: inline-flex; align-items: center; gap: 18px; padding: 28px 48px; background: #22c55e; color: #ffffff; border-radius: 999px; font-size: 54px; font-weight: 700; }
-.end .web { margin-top: 34px; font-size: 40px; font-weight: 700; color: #0f172a; }
+.end .wa { margin-top: 60px; }
+.end .contact { margin-top: 30px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.end .contact span { display: inline-flex; align-items: center; gap: 16px; padding: 18px 34px; border: 4px solid var(--accent); border-radius: 999px; font-size: 40px; font-weight: 700; color: #0f172a; }
+.end .contact svg { color: var(--accent); }
