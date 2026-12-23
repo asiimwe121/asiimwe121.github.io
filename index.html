@@ -416,67 +416,62 @@
 
     .whatsapp-button:hover { color: var(--navy); }
 
-    /* On phones the top section stacks and centres */
-    /* On phones: logo on the left with a small title under it,
-       my name in the middle on one line with the buttons under it,
-       what we build underneath */
+    /* On phones the top section is one centred column:
+       logo, name, title, contact buttons, then what we build */
     @media (max-width: 760px) {
       .intro {
-        display: grid;
-        grid-template-columns: auto 1fr;
-        grid-template-areas:
-          "logo  name"
-          "logo  title"
-          "logo  links"
-          "build build";
+        flex-direction: column;
         align-items: center;
-        gap: 6px 12px;
+        text-align: center;
+        gap: 20px;
       }
 
-      /* Let the logo, name and title sit directly in the grid */
-      .brand,
-      .name-block,
-      .intro-side {
-        display: contents;
+      .brand {
+        flex-direction: column;
+        gap: 14px;
       }
 
       .logo {
-        grid-area: logo;
-        width: 84px;
+        width: 104px;
       }
 
-      .title {
-        grid-area: title;
-        justify-self: center;
-        font-size: 13px;
-        letter-spacing: 0;
+      .name-block {
+        align-items: center;
+        gap: 6px;
       }
 
       .name {
-        grid-area: name;
-        justify-self: center;
-        align-self: end;
         white-space: nowrap;
-        font-size: clamp(28px, 8vw, 48px);
+        font-size: clamp(34px, 10vw, 52px);
+      }
+
+      .title {
+        font-size: 14px;
+        letter-spacing: 0;
+      }
+
+      .intro-side {
+        align-items: center;
+        gap: 16px;
       }
 
       .social-links {
-        grid-area: links;
-        justify-self: center;
-        align-self: start;
-        margin-top: 4px;
-        gap: 8px;
+        gap: 10px;
       }
 
       .round-button {
-        width: 40px;
-        height: 40px;
+        width: 44px;
+        height: 44px;
       }
 
       .we-build {
-        grid-area: build;
         justify-content: center;
-        margin-top: 8px;
+        gap: 8px;
+      }
+
+      .we-build-label {
+        flex-basis: 100%;
+        margin: 0;
       }
     }
 
