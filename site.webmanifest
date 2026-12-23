@@ -1,11 +1,14 @@
 {
+  "id": "/",
   "name": "Asiimwe Allan",
   "short_name": "Asiimwe Allan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1b2a",
+  "theme_color": "#e8593b",
   "icons": [
-    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "images/logo-512.png", "sizes": "512x512", "type": "image/png" }
-  ],
-  "theme_color": "#22d3ee",
-  "background_color": "#ffffff",
-  "display": "browser"
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "images/logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
 }
